@@ -1,6 +1,6 @@
 # Enterprise Multi-Site Network Architecture & ISMS Hardening Blueprint
 
-[![Enterprise Network Topology](network-topology.png)](network-topology.png)
+[![Enterprise Network Topology](network-topology.jpg)](network-topology.jpg)
 
 ## 📌 Executive & Architectural Overview
 This repository showcases a production-grade, highly resilient, and compliant enterprise network infrastructure blueprint designed to support **1,000+ endpoint nodes** across multi-floor environments and decentralized regional sites. 
